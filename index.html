@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI for Sustainable Climate</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b1220;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #7c3aed, #22d3ee);
+      padding: 3rem 1.5rem;
+      text-align: center;
+      color: #020617;
+    }
+    header h1 {
+      font-size: 2.6rem;
+      margin-bottom: 0.5rem;
+    }
+    header p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 1.1rem;
+    }
+    section {
+      padding: 3rem 1.5rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .card {
+      background: #020617;
+      border-radius: 18px;
+      padding: 1.8rem;
+      margin-bottom: 1.8rem;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+    }
+    h2 {
+      color: #38bdf8;
+      margin-bottom: 0.8rem;
+    }
+    ul {
+      padding-left: 1.2rem;
+    }
+    input {
+      padding: 0.6rem;
+      border-radius: 8px;
+      border: none;
+      margin-right: 0.5rem;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.7rem 1.6rem;
+      background: #22d3ee;
+      color: #020617;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #020617;
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>AI Challenge for Sustainable Climate</h1>
+  <p>
+    A functional AI-based project that simulates how artificial intelligence can analyze
+    climate data and generate sustainability solutions.
+  </p>
+</header>
+
+<section>
+  <div class="card">
+    <h2>Project Overview</h2>
+    <p>
+      This project addresses climate change using Artificial Intelligence. The system
+      simulates how AI processes environmental data to identify risks and recommend
+      sustainable actions for communities and cities.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Operating Mechanism</h2>
+    <ul>
+      <li>Input climate-related data (temperature, emissions, energy use)</li>
+      <li>AI model analyzes patterns and trends</li>
+      <li>Risk levels are identified</li>
+      <li>Sustainability recommendations are generated</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Interactive AI Simulation</h2>
+    <p>Enter a city name and simulate AI climate analysis.</p>
+    <input type="text" id="city" placeholder="Enter city name" />
+    <button class="btn" onclick="analyzeClimate()">Analyze Climate Data</button>
+    <p id="output" style="margin-top:1rem; color:#a5f3fc;"></p>
+  </div>
+
+  <div class="card">
+    <h2>Applications</h2>
+    <ul>
+      <li>Smart cities and urban planning</li>
+      <li>Carbon footprint monitoring</li>
+      <li>Climate risk prediction</li>
+      <li>Environmental education and awareness</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Approximate Physical Model</h2>
+    <p>
+      A model city with temperature and CO₂ sensors connected to a microcontroller.
+      Data is sent to a computer where the AI dashboard displays risk levels and
+      sustainability alerts in real time.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>AI for Sustainable Climate • Student Project</p>
+</footer>
+
+<script>
+  function analyzeClimate() {
+    const city = document.getElementById("city").value;
+    const output = document.getElementById("output");
+
+    if (city.trim() === "") {
+      output.innerText = "Please enter a city name to begin analysis.";
+      return;
+    }
+
+    output.innerText =
+      "AI Analysis for " + city + ": Rising temperature trends detected. " +
+      "Predicted risk level: Moderate. Recommended actions include reducing fossil fuel use, " +
+      "improving public transport, and increasing green spaces.";
+  }
+</script>
+
+</body>
+</html>
